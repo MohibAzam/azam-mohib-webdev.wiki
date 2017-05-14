@@ -4,7 +4,7 @@ Hi there! My name is Mohib Azam, and I am a rising third-year at Northeastern Un
 
 I'll be using this repository to store some of the work that I do for my Web Development class, namely the assignments and in-class coding. I have already started making folders for the material we work on in class, and because it seems directly related to the assignments, I feel it would be helpful to continue to add any such information here. Naturally, since the originally codebase that this project is cloned from was meant to be a template for our assignment work, any work I do for the assignments will be done here. However, because the project will probably have some notable differences from the assignment work, and because I wish to keep that work separate for organization purposes, the code for the project will be placed in a separate repository.
 
-The Home Page can be found here: https://azam-mohib-webdev.herokuapp.com/
+My Home Page on Heroku can be found here: https://azam-mohib-webdev.herokuapp.com/
 
 The Project Repository can be found here: https://github.com/MohibAzam/azam-mohib-webdev-project
 
