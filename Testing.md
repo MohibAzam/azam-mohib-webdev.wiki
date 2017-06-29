@@ -1,0 +1,70 @@
+# Steps to test the application
+
+## Phase I: Anonymous User
+
+1. Navigate to the home page
+2. Click on the button on the home that leads to the search page
+3. Enter a game that you would like to get results for
+4. Hit the button to get results for that game
+5. The page should now populate with results. Click on one of them
+6. You should now be at a details page. 
+7. Repeat the previous steps, except this time use the search bar in the header.
+
+## Phase II: Normal User
+
+If desired, repeat the steps seen in Phase I once you've logged in. They should work as they did previously
+You can also run through these steps using the users there were meant to be pre-made in the application. Registering new ones simply proves that the registration works.
+
+1. Navigate to the home page
+2. Click on the header text or on the link in the home page to log in. 
+3. Register a brand new user (without Facebook). You can try not filling in certain fields, using the username of one of the users I should've already made, or not having matching passwords: None of these should work.
+4. Once you've successfully logged in, use the home page button or click your name in the header (or the person glyphicon in the footer on mobile) to access your profile.
+5. Add a comment to your profile. If you try refreshing the page, it should still be there.
+6. Using the username search area, enter one of the known usernames (alice, bob, etc.). You should be navigated to their profile.
+7. Write a comment on their profile. If you try refreshing the page, it should still be there. 
+8. Follow that user
+9. If you click on your name from the comment, it should navigate back to your profile. That user should now also be on your following list.
+10. Go back to that user's page and unfollow them. If you know navigate back to your profile, that user should now be off your following list
+11. Search for a game and navigate to its details page. 
+12. Write a comment on that page. It should stay there upon refresh.
+13. Add that game to your wishlist and gamelist
+14. Repeat Steps 11-13 for two more games
+15. Navigate back to your profile and click on your wishlist.
+16. The games you've added should appear on that list
+17. Go back to your profile and click on your gamelist.
+18. The games you've added should appear on that list. Edit one of them 
+19. Fill in the fields as you desire. Then, save your changes and go back to the gamelist
+20. The changes you've made should be seen visibly one the game that you edited. 
+21. Navigate back to your profile
+22. Click on the button to go edit your profile settings
+23. Make the changes that you desire and save them.
+24. These edits should be made visible on your profile page. Once you've seen them, log out.
+25. Register as a brand new user through Facebook. If this is not possible, use the pre-registered user that you previously wrote a comment.
+26. If you log in through Facebook, you should notice that certain aspects of your profile were taken from your Facebook profile. Otherwise, you should notice the comment you wrote is still there.
+27. Navigate to the user you previous logged in as. 
+28. Write a comment on their profile.
+29. Check their wishlist. You should see their wishlists, save for the buttons to delete aspects of it.
+30. Do the same for the gamelist. Once again, you can edit the list but you can see the data.
+31. If you desire, repeat some of the above steps for this newly logged in user.
+32. Log out
+33. Log back in as the first user you registered as and navigate to your wishlist.
+34. 
+
+## Phase III: Admin User
+
+If desired, repeat the steps seen in Phase II once you've logged in. They should work as they did previously.
+
+1. Navigate to the home page
+2. Log in as the admin user (username: admin, password: admin)
+3. Click on the eye glyphicon or the new button in the Home page to navigate to the Admin page.
+
+## Phase IV: Security
+
+1. While logged out, use the search bar to navigate to a game that users have written comments on.
+2. Try clicking on one of the users. You should notice that you'll be kicked to the login page
+3. Try accessing any "profile" related pages. None of these should work
+4. Try accessing any "admin" related pages. These shouldn't work either
+5. Log in as a Normal User. 
+6. Navigate to another user's profile
+7. Try adjusting the URL so that you can get to the page where you can edit the other user's gamelist or profile information. This shouldn't work.
+8. Try accessing any "admin" related pages. These shouldn't work either.
