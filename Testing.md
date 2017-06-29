@@ -48,7 +48,11 @@ You can also run through these steps using the users there were meant to be pre-
 31. If you desire, repeat some of the above steps for this newly logged in user.
 32. Log out
 33. Log back in as the first user you registered as and navigate to your wishlist.
-34. 
+34. Delete one of the games on your wishlist. It should be gone now, even on refresh
+35. Click the button to delete the entire list. All of the games should be gone now.
+36. Repeat steps 34-35 for the gamelist.
+37. Go to your profile and delete your user
+38. If you try logging in again, that user should not be available.
 
 ## Phase III: Admin User
 
@@ -57,6 +61,20 @@ If desired, repeat the steps seen in Phase II once you've logged in. They should
 1. Navigate to the home page
 2. Log in as the admin user (username: admin, password: admin)
 3. Click on the eye glyphicon or the new button in the Home page to navigate to the Admin page.
+4. Navigate to the page with the list of users. The page should populate with all registered users.
+5. Click the edit button for one of the users and make note of their userId (you'll need this later).
+6. Make the changes that you desire and save them
+7. Go back to the menu and repeat Steps 4-7 for the Game list and UserGame list. For the UserGame list, edit a game so that its userId matches that of the user you edited.
+8. Logout and login as the user you edited.
+9. Search for the game whose name you edited and go to its page. It should have some different data now.
+10. Go to the user's gamelist. The UserGame whose userId matches yours should now appear in your list. 
+11. Logout
+12. Log back in as the admin
+13. Try deleting a user different from the one you edited, and try deleting the userGame you edited.
+14. Logout
+15. If you try logging in as the user you deleted, it should fail.
+16. Login as the user whose userGame you've deleted
+17. Navigate to the user's gamelist. That userGame should be gone.
 
 ## Phase IV: Security
 
