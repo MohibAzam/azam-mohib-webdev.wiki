@@ -69,7 +69,7 @@ If desired, repeat the steps seen in Phase II once you've logged in. They should
 5. Click the button to create a new user. Fill in the form as you desire and then click Create User. It should now show up on the list.
 6. Click the edit button for one of the users and make note of their userId (you'll need this later).
 7. Make the changes that you desire and save them
-8. Go back to the menu and repeat Steps 4-7 for the Game list and UserGame list. For the UserGame list, edit a usergame so that its userId matches that of the user you edited. Do note that you unfortunately cannot create UserGames on your own because of the tight bonding they have with the user and domain objects, though they can of course be edited and deleted. 
+8. Go back to the menu and repeat Steps 4-7 for the Game list and UserGame list. For the UserGame list, edit a usergame so that its userId matches that of the user you edited. Do note that you unfortunately cannot create UserGames on your own because of the initial bonding they have with the user and domain objects, though they can of course be edited and deleted. 
 9. Logout and login as the user you edited.
 10. Search for the game whose name you edited and go to its page. It should have some different data now.
 11. Go to the user's gamelist. The UserGame whose userId matches yours should now appear in your list. 
